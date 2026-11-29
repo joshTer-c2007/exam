@@ -1,6 +1,6 @@
 export interface Proveedor {
-    id: string;
-    ciudad: string;
+  nombre: string;
+  ciudad: string;
 }
 
 export interface Producto {
